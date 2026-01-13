@@ -1,0 +1,14 @@
+{
+  "name": "azure-devops-lab-ci-cd-app",
+  "version": "1.0.0",
+  "description": "Simple Node health-check server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/test-server.js"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "license": "MIT"
+}
